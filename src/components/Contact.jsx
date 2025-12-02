@@ -18,7 +18,7 @@ const Contact = () => {
       if (data.success) {
         setResult("");
         event.target.reset();
-        alert("success");
+        
       }
     } catch (error) {
       console.log(error);
